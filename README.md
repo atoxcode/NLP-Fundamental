@@ -207,6 +207,14 @@ Jika buku atau kode ini Anda gunakan dalam penelitian, tugas akhir, atau materi 
 
 **Dr. Eng. Defry Hamdhana**
 Program Studi Magister Teknik Informatika, Universitas Malikussaleh
-Email: `[email]` · Google Scholar: `[tautan]`
 
-Dapatkan buku cetaknya melalui `[tautan pembelian]`.
+<p>
+  <a href="mailto:[email]"><img src="https://img.shields.io/badge/Email-Hubungi%20Penulis-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
+  <a href="[tautan Google Scholar]"><img src="https://img.shields.io/badge/Google%20Scholar-Profil-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" alt="Google Scholar"></a>
+</p>
+
+Dapatkan buku cetaknya melalui tombol berikut:
+
+<p>
+  <a href="[tautan pembelian]"><img src="https://img.shields.io/badge/Beli%20Buku%20Cetak-Pesan%20Sekarang-2E7D32?style=for-the-badge&logo=bookstack&logoColor=white" alt="Beli Buku Cetak"></a>
+</p>
